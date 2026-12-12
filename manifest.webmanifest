@@ -1,7 +1,7 @@
 {
   "id": "/guard-route-workbench/",
-  "name": "車行路線工作台",
-  "short_name": "路線工作台",
+  "name": "車行路線",
+  "short_name": "車行路線",
   "lang": "zh-Hant-TW",
   "start_url": "./",
   "scope": "./",
