@@ -1,8 +1,7 @@
 name: 預抓 TDX 航班、高鐵、台鐵資料
 on:
   schedule:
-    - cron: '17 19 * * *'   # 每天台灣時間 03:17
-    - cron: '17 7 * * *'    # 每天台灣時間 15:17
+    - cron: '17 19 */10 * *'   # 每 10 天台灣時間 03:17（UTC 前一天 19:17）
   workflow_dispatch:
 permissions:
   contents: write
